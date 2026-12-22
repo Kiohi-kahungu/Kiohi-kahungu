@@ -6,16 +6,23 @@ I'm the founder of Mizani Analytics, a two-person practice in Naivasha, Kenya. I
 
 I hold a BSc in Actuarial Science and Statistics from Moi University (Second Class Upper Division).
 
-## Featured projects
+## Client projects
 
 | Project | What it does | Built with |
 |---|---|---|
 | **Hardware and water business system** | Runs a hardware shop and a water supply business offline: stock, sales, credit, daily close and metered billing | Electron, React, SQLite |
+| **Pharmacy sales and stock system** | Handles sales, purchases, stock, batch and expiry tracking, and low-stock alerts for a small pharmacy | Electron, React, SQLite |
 | **Electrical shop system** | Runs an electrical supplies shop and syncs two computers through Google Drive, with no hosting bill | Electron, React, SQLite |
+| **Hospitality management system** | Covers sales, bookings, branch stock transfers and split payments for a bar, restaurant and accommodation business | Electron, Supabase |
 | **Chama management system** | Tracks members, contributions, welfare, fines and projects for a self-help group | Electron, React, SQLite |
-| **M-Pesa spending analysis** | Turns a PDF statement of 2,113 transactions into categorised data and shows the true cost of Fuliza borrowing | Python, pandas, Excel |
 
 Client code is private, and client names are left out. I'm happy to walk through any of these systems.
+
+## Personal projects
+
+- **M-Pesa spending analysis (Python, pandas, Excel):** turns a PDF statement of 2,113 transactions into categorised data and shows the true cost of Fuliza borrowing.
+- **Mizani Business (in development):** an online business management system where each small business chooses only the modules it needs.
+- **Personal Performance System (in development):** a planning app that works offline on a phone and laptop and syncs between them.
 
 ## University projects
 
@@ -37,7 +44,7 @@ I start with the business, not the code: how money and stock move, who is allowe
 
 ## Contact
 
-I'm open to internships, graduate roles and funded postgraduate study in data, finance and technology.
+I'm open to internships, graduate roles and funded postgraduate study in data, finance and technology, anywhere, including remote work.
 
 - LinkedIn: [linkedin.com/in/dennis-kahungu-52b0a3269](https://www.linkedin.com/in/dennis-kahungu-52b0a3269)
 - Email: denniskiohi0@gmail.com
