@@ -1,16 +1,43 @@
-## Hi there 👋
+# Dennis Kiohi Kahungu
 
-<!--
-**Kiohi-kahungu/Kiohi-kahungu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Actuarial science graduate building data and business systems for Kenyan SMEs**
 
-Here are some ideas to get you started:
+I'm the founder of Mizani Analytics, a two-person practice in Naivasha, Kenya. I work with small businesses that run on notebooks and scattered Excel files, and turn those records into reports and systems their owners can use to make decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I hold a BSc in Actuarial Science and Statistics from Moi University (Second Class Upper Division).
+
+## Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **Hardware and water business system** | Runs a hardware shop and a water supply business offline: stock, sales, credit, daily close and metered billing | Electron, React, SQLite |
+| **Electrical shop system** | Runs an electrical supplies shop and syncs two computers through Google Drive, with no hosting bill | Electron, React, SQLite |
+| **Chama management system** | Tracks members, contributions, welfare, fines and projects for a self-help group | Electron, React, SQLite |
+| **M-Pesa spending analysis** | Turns a PDF statement of 2,113 transactions into categorised data and shows the true cost of Fuliza borrowing | Python, pandas, Excel |
+
+Client code is private, and client names are left out. I'm happy to walk through any of these systems.
+
+## University projects
+
+- **Pension fund analysis (2026):** studied how a personal pension fund performed and projected whether it could keep paying retirees over the long term.
+- **Life insurance pricing (2025):** built an Excel model that works out what a life insurance policy should cost and how much money to set aside for future claims.
+- **Population trends (2024, group project):** used past population data to forecast future changes and presented the results in a Tableau dashboard.
+
+## Skills
+
+- **Data and reporting:** Excel, Python (pandas), R, Tableau
+- **Actuarial:** life contingencies, reserving, pension projections, risk analysis
+- **Systems:** requirements gathering, business rules, testing, SQLite, Electron and React
+- **AI-powered development:** turning business needs into precise specifications, directing AI tools to build them, and testing and correcting the results
+- **Currently deepening:** SQL, Power BI, JavaScript and software architecture
+
+## How I work
+
+I start with the business, not the code: how money and stock move, who is allowed to do what, and what the owner needs to know each day. I turn that into clear rules, direct AI development tools to build quickly, and test each feature against real cases before release. It lets a two-person practice deliver systems that small businesses can afford.
+
+## Contact
+
+I'm open to internships, graduate roles and funded postgraduate study in data, finance and technology.
+
+- LinkedIn: [linkedin.com/in/dennis-kahungu-52b0a3269](https://www.linkedin.com/in/dennis-kahungu-52b0a3269)
+- Email: denniskiohi0@gmail.com
